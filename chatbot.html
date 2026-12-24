@@ -536,7 +536,7 @@
 
         if (!response.ok) {
             console.error("Backend returned error:", answerSdp);
-            throw new Error("Failed to get SDP from backend");
+            throw new Error(`Backend ${response.status}: ${answerSdp}`);
         }
 
         console.log("SDP answer received:", answerSdp);
