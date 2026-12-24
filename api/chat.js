@@ -15,7 +15,7 @@ export default async function handler(req, res) {
     `--${boundary}--\r\n`;
 
   try {
-    const response = await fetch("https://api.openai.com/v1/realtime/calls?model=gpt-realtime-mini", {
+    const response = await fetch("https://api.openai.com/v1/realtime/calls?model=gpt-realtime-2.1-mini", {
       method: "POST",
       headers: {
         "Authorization": `Bearer ${process.env.OPENAI_API_KEY}`,
